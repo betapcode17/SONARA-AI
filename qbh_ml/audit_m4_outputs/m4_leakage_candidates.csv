@@ -1,0 +1,21 @@
+layer,pair_group,song_a_source,song_a_key,song_a_title,song_b_source,song_b_key,song_b_title,exact_match,fuzzy_ratio,token_jaccard,acoustic_cos,best_pitch_shift,status
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00018,Only Mom Is Good in the World (Shi Shang Zhi You Ma Ma Hao),HumTrans,humtrans_0084,,,,,0.8609,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00020,Happy Birthday,HumTrans,humtrans_0004,,,,,0.8503,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00024,Clay Doll (Niwawa),HumTrans,humtrans_0244,,,,,0.8829,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00026,Great Wall Ballad (Chang Cheng Yao),HumTrans,humtrans_0333,,,,,0.8834,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00029,Jasmine Flower (Mo Li Hua),HumTrans,humtrans_0081,,,,,0.865,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00030,London Bridge Is Falling Down,HumTrans,humtrans_0010,,,,,0.8612,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00038,Gathering (Ping Ju),HumTrans,humtrans_0178,,,,,0.893,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00046,Descendants of the Dragon (Long De Chuan Ren),HumTrans,humtrans_0100,,,,,0.9478,0,NEAR_DUPLICATE_REVIEW
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00013,Little Donkey (Xiao Mao Lu),HumTrans,humtrans_0036,,,,,0.8379,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00011,Ten Little Indians,HumTrans,humtrans_0030,,,,,0.8342,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00014,Twinkle Twinkle Little Star,HumTrans,humtrans_0009,,,,,0.8312,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00013,Little Donkey (Xiao Mao Lu),HumTrans,humtrans_0025,,,,,0.815,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00027,Youth Dance (Qing Chun Wu Qu),HumTrans,humtrans_0140,,,,,0.8101,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00034,Home Sweet Home,HumTrans,humtrans_0077,,,,,0.7952,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00034,Home Sweet Home,HumTrans,humtrans_0053,,,,,0.7936,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00048,Happy Years (Huan Le Nian Hua),HumTrans,humtrans_0147,,,,,0.7766,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00013,Little Donkey (Xiao Mao Lu),HumTrans,humtrans_0016,,,,,0.7734,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00018,Only Mom Is Good in the World (Shi Shang Zhi You Ma Ma Hao),HumTrans,humtrans_0449,,,,,0.7733,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00028,Autumn Cicada (Qiu Chan),HumTrans,humtrans_0491,,,,,0.7696,0,BELOW_THRESHOLD_TOP
+Layer2_Acoustic,MIR-QBSH_vs_HumTrans,MIR-QBSH,MIR-QBSH-00022,Brother John / Two Tigers (Are you sleeping),HumTrans,humtrans_0051,,,,,0.7656,0,BELOW_THRESHOLD_TOP

@@ -1,0 +1,501 @@
+{
+  "total_queries": 62,
+  "queries": [
+    {
+      "query_filename": "1234.m4a",
+      "query_nfc": "1234.m4a",
+      "target_song_code": "song_0301",
+      "target_filename": "song_0301.mp3",
+      "target_title": "1 2 3 4",
+      "target_artist": "Chi Dân"
+    },
+    {
+      "query_filename": "50CuocGoiNho.wav",
+      "query_nfc": "50CuocGoiNho.wav",
+      "target_song_code": "song_0303",
+      "target_filename": "song_0303.mp3",
+      "target_title": "50 CUỘC GỌI NHỠ",
+      "target_artist": "TINH HÀ \"SAY HI\", CoolKid, Quang Hùng MasterD, Jaysonlei, CODYNAMVO"
+    },
+    {
+      "query_filename": "Anh_Đánh_Rơi_Người_Yêu_Này.wav",
+      "query_nfc": "Anh_Đánh_Rơi_Người_Yêu_Này.wav",
+      "target_song_code": "song_0307",
+      "target_filename": "song_0307.mp3",
+      "target_title": "Anh Đánh Rơi Người Yêu Này",
+      "target_artist": "Andiez, AMEE"
+    },
+    {
+      "query_filename": "anhdaquenvoicodon.wav",
+      "query_nfc": "anhdaquenvoicodon.wav",
+      "target_song_code": "song_0306",
+      "target_filename": "song_0306.mp3",
+      "target_title": "Anh Đã Quen Với Cô Đơn (Music Home Mùa 1)",
+      "target_artist": "SOOBIN"
+    },
+    {
+      "query_filename": "anhnhaodauthe.m4a",
+      "query_nfc": "anhnhaodauthe.m4a",
+      "target_song_code": "song_0308",
+      "target_filename": "song_0308.mp3",
+      "target_title": "Anh Nhà Ở Đâu Thế?",
+      "target_artist": "AMEE, B Ray"
+    },
+    {
+      "query_filename": "AnhNhaODauThe.mp3",
+      "query_nfc": "AnhNhaODauThe.mp3",
+      "target_song_code": "song_0308",
+      "target_filename": "song_0308.mp3",
+      "target_title": "Anh Nhà Ở Đâu Thế?",
+      "target_artist": "AMEE, B Ray"
+    },
+    {
+      "query_filename": "Anthem.mp3",
+      "query_nfc": "Anthem.mp3",
+      "target_song_code": "song_0507",
+      "target_filename": "song_0507.mp3",
+      "target_title": "Wind's Anthem (feat. suis From Yorushika)",
+      "target_artist": "Eve"
+    },
+    {
+      "query_filename": "bacphan.wav",
+      "query_nfc": "bacphan.wav",
+      "target_song_code": "song_0314",
+      "target_filename": "song_0314.mp3",
+      "target_title": "Bạc Phận",
+      "target_artist": "ICM, Jack - J97, K-ICM"
+    },
+    {
+      "query_filename": "badguy.wav",
+      "query_nfc": "badguy.wav",
+      "target_song_code": "song_0054",
+      "target_filename": "song_0054.mp3",
+      "target_title": "bad guy",
+      "target_artist": "Billie Eilish"
+    },
+    {
+      "query_filename": "baotien1mobinhyen.wav",
+      "query_nfc": "baotien1mobinhyen.wav",
+      "target_song_code": "song_0317",
+      "target_filename": "song_0317.mp3",
+      "target_title": "Bao Tiền Một Mớ Bình Yên?",
+      "target_artist": "14 Casper, Bon Nghiêm"
+    },
+    {
+      "query_filename": "Bầu-trời-mới.mp3",
+      "query_nfc": "Bầu-trời-mới.mp3",
+      "target_song_code": "song_0318",
+      "target_filename": "song_0318.mp3",
+      "target_title": "Bầu Trời Mới",
+      "target_artist": "Da LAB, Minh Tốc & Lam"
+    },
+    {
+      "query_filename": "Bạch-nguyệt.mp3",
+      "query_nfc": "Bạch-nguyệt.mp3",
+      "target_song_code": "song_0315",
+      "target_filename": "song_0315.mp3",
+      "target_title": "Bạch Nguyệt Quang Và Nốt Chu Sa / 白月光与朱砂痣",
+      "target_artist": "Đại Tử (Da Zi)"
+    },
+    {
+      "query_filename": "bonchulam.wav",
+      "query_nfc": "bonchulam.wav",
+      "target_song_code": "song_0322",
+      "target_filename": "song_0322.mp3",
+      "target_title": "Bốn Chữ Lắm",
+      "target_artist": "Trúc Nhân, Trương Thảo Nhi"
+    },
+    {
+      "query_filename": "BongHoaDepNhat.wav",
+      "query_nfc": "BongHoaDepNhat.wav",
+      "target_song_code": "song_0323",
+      "target_filename": "song_0323.mp3",
+      "target_title": "Bông Hoa Đẹp Nhất",
+      "target_artist": "Quân A.P"
+    },
+    {
+      "query_filename": "buocquanhau.wav",
+      "query_nfc": "buocquanhau.wav",
+      "target_song_code": "song_0329",
+      "target_filename": "song_0329.mp3",
+      "target_title": "Bước Qua Nhau",
+      "target_artist": "Vũ."
+    },
+    {
+      "query_filename": "buongdoitaynhaura.wav",
+      "query_nfc": "buongdoitaynhaura.wav",
+      "target_song_code": "song_0327",
+      "target_filename": "song_0327.mp3",
+      "target_title": "Buông Đôi Tay Nhau Ra",
+      "target_artist": "Sơn Tùng M-TP"
+    },
+    {
+      "query_filename": "Catch-the-moment.mp3",
+      "query_nfc": "Catch-the-moment.mp3",
+      "target_song_code": "song_0331",
+      "target_filename": "song_0331.mp3",
+      "target_title": "Catch The Moment",
+      "target_artist": "LiSA"
+    },
+    {
+      "query_filename": "Chắc ai đó sẽ về.m4a",
+      "query_nfc": "Chắc ai đó sẽ về.m4a",
+      "target_song_code": "song_0333",
+      "target_filename": "song_0333.mp3",
+      "target_title": "Chắc Ai Đó Sẽ Về",
+      "target_artist": "Sơn Tùng M-TP"
+    },
+    {
+      "query_filename": "chiatay.wav",
+      "query_nfc": "chiatay.wav",
+      "target_song_code": "song_0335",
+      "target_filename": "song_0335.mp3",
+      "target_title": "Chia Tay",
+      "target_artist": "Bùi Anh Tuấn"
+    },
+    {
+      "query_filename": "Cho-chut.wav",
+      "query_nfc": "Cho-chut.wav",
+      "target_song_code": "song_0337",
+      "target_filename": "song_0337.mp3",
+      "target_title": "Chờ Chút",
+      "target_artist": "TINH HÀ \"SAY HI\", CONGB"
+    },
+    {
+      "query_filename": "Chờ chút.m4a",
+      "query_nfc": "Chờ chút.m4a",
+      "target_song_code": "song_0337",
+      "target_filename": "song_0337.mp3",
+      "target_title": "Chờ Chút",
+      "target_artist": "TINH HÀ \"SAY HI\", CONGB"
+    },
+    {
+      "query_filename": "chungtacuahientai.wav",
+      "query_nfc": "chungtacuahientai.wav",
+      "target_song_code": "song_0339",
+      "target_filename": "song_0339.mp3",
+      "target_title": "Chúng Ta Của Hiện Tại",
+      "target_artist": "Sơn Tùng M-TP"
+    },
+    {
+      "query_filename": "chungtakhongthuocvenhau.wav",
+      "query_nfc": "chungtakhongthuocvenhau.wav",
+      "target_song_code": "song_0340",
+      "target_filename": "song_0340.mp3",
+      "target_title": "Chúng Ta Không Thuộc Về Nhau",
+      "target_artist": "Sơn Tùng M-TP"
+    },
+    {
+      "query_filename": "chuyendoita.wav",
+      "query_nfc": "chuyendoita.wav",
+      "target_song_code": "song_0341",
+      "target_filename": "song_0341.mp3",
+      "target_title": "Chuyện Đôi Ta",
+      "target_artist": "Emcee L (Da LAB)"
+    },
+    {
+      "query_filename": "chuyenrang.wav",
+      "query_nfc": "chuyenrang.wav",
+      "target_song_code": "song_0342",
+      "target_filename": "song_0342.mp3",
+      "target_title": "Chuyện Rằng",
+      "target_artist": "Thịnh Suy"
+    },
+    {
+      "query_filename": "co-em.wav",
+      "query_nfc": "co-em.wav",
+      "target_song_code": "song_0347",
+      "target_filename": "song_0347.mp3",
+      "target_title": "Có Em (feat. Low G)",
+      "target_artist": "Madihu, Low G"
+    },
+    {
+      "query_filename": "crossingfield.wav",
+      "query_nfc": "crossingfield.wav",
+      "target_song_code": "song_0194",
+      "target_filename": "song_0194.mp3",
+      "target_title": "Crossing Field",
+      "target_artist": "LiSA"
+    },
+    {
+      "query_filename": "diquamuacodon.wav",
+      "query_nfc": "diquamuacodon.wav",
+      "target_song_code": "song_0328",
+      "target_filename": "song_0328.mp3",
+      "target_title": "Bước Qua Mùa Cô Đơn",
+      "target_artist": "Vũ."
+    },
+    {
+      "query_filename": "dubaothoitiethomnaymua.wav",
+      "query_nfc": "dubaothoitiethomnaymua.wav",
+      "target_song_code": "song_0361",
+      "target_filename": "song_0361.mp3",
+      "target_title": "Dự Báo Thời Tiết Hôm Nay Mưa",
+      "target_artist": "GREY D"
+    },
+    {
+      "query_filename": "eye-nose-lip.wav",
+      "query_nfc": "eye-nose-lip.wav",
+      "target_song_code": "song_0384",
+      "target_filename": "song_0384.mp3",
+      "target_title": "Eyes, Nose, Lips",
+      "target_artist": "TAEYANG"
+    },
+    {
+      "query_filename": "Fiction.mp3",
+      "query_nfc": "Fiction.mp3",
+      "target_song_code": "song_0385",
+      "target_filename": "song_0385.mp3",
+      "target_title": "Fiction",
+      "target_artist": "Sumika"
+    },
+    {
+      "query_filename": "Hazy.mp3",
+      "query_nfc": "Hazy.mp3",
+      "target_song_code": "song_0395",
+      "target_filename": "song_0395.mp3",
+      "target_title": "Hazy Moon",
+      "target_artist": "Hatsune Miku"
+    },
+    {
+      "query_filename": "Hãy-để-tôi-ôm.mp3",
+      "query_nfc": "Hãy-để-tôi-ôm.mp3",
+      "target_song_code": "song_0367",
+      "target_filename": "song_0367.mp3",
+      "target_title": "Để Tôi Ôm Em Bằng Giai Điệu Này",
+      "target_artist": "Kai Đinh, MIN, GREY D"
+    },
+    {
+      "query_filename": "Kaikai.mp3",
+      "query_nfc": "Kaikai.mp3",
+      "target_song_code": "song_0404",
+      "target_filename": "song_0404.mp3",
+      "target_title": "Kaikai Kitan",
+      "target_artist": "Eve"
+    },
+    {
+      "query_filename": "Lạ lùng.m4a",
+      "query_nfc": "Lạ lùng.m4a",
+      "target_song_code": "song_0408",
+      "target_filename": "song_0408.mp3",
+      "target_title": "Lạ Lùng",
+      "target_artist": "Vũ."
+    },
+    {
+      "query_filename": "Loser.mp3",
+      "query_nfc": "Loser.mp3",
+      "target_song_code": "song_0321",
+      "target_filename": "song_0321.mp3",
+      "target_title": "Loser",
+      "target_artist": "BIGBANG"
+    },
+    {
+      "query_filename": "neunhutachangcon.wav",
+      "query_nfc": "neunhutachangcon.wav",
+      "target_song_code": "song_0429",
+      "target_filename": "song_0429.mp3",
+      "target_title": "Nếu Như Ta Chẳng Còn",
+      "target_artist": "RPT MCK"
+    },
+    {
+      "query_filename": "Ngày này năm ấy.m4a",
+      "query_nfc": "Ngày này năm ấy.m4a",
+      "target_song_code": "song_0437",
+      "target_filename": "song_0437.mp3",
+      "target_title": "Ngày Này Năm Ấy",
+      "target_artist": "Việt Anh"
+    },
+    {
+      "query_filename": "Như anh đã thấy em.m4a",
+      "query_nfc": "Như anh đã thấy em.m4a",
+      "target_song_code": "song_0441",
+      "target_filename": "song_0441.mp3",
+      "target_title": "Như Anh Đã Thấy Em",
+      "target_artist": "PhucXp, Freak D"
+    },
+    {
+      "query_filename": "oldtown.wav",
+      "query_nfc": "oldtown.wav",
+      "target_song_code": "song_0190",
+      "target_filename": "song_0190.mp3",
+      "target_title": "Old Town Road (feat. Billy Ray Cyrus) [Remix]",
+      "target_artist": "Lil Nas X"
+    },
+    {
+      "query_filename": "Phép màu.m4a",
+      "query_nfc": "Phép màu.m4a",
+      "target_song_code": "song_0453",
+      "target_filename": "song_0453.mp3",
+      "target_title": "Phép Màu (From Đàn Cá Gỗ Original Soundtrack)",
+      "target_artist": "MAYDAYs, Minh Tốc & Lam"
+    },
+    {
+      "query_filename": "Phép-màu.mp3",
+      "query_nfc": "Phép-màu.mp3",
+      "target_song_code": "song_0453",
+      "target_filename": "song_0453.mp3",
+      "target_title": "Phép Màu (From Đàn Cá Gỗ Original Soundtrack)",
+      "target_artist": "MAYDAYs, Minh Tốc & Lam"
+    },
+    {
+      "query_filename": "phiasaumotcogai.wav",
+      "query_nfc": "phiasaumotcogai.wav",
+      "target_song_code": "song_0455",
+      "target_filename": "song_0455.mp3",
+      "target_title": "Phía Sau Một Cô Gái",
+      "target_artist": "SOOBIN"
+    },
+    {
+      "query_filename": "photograph.wav",
+      "query_nfc": "photograph.wav",
+      "target_song_code": "song_0109",
+      "target_filename": "song_0109.mp3",
+      "target_title": "Photograph",
+      "target_artist": "Ed Sheeran"
+    },
+    {
+      "query_filename": "Quá đủ rồi.m4a",
+      "query_nfc": "Quá đủ rồi.m4a",
+      "target_song_code": "song_0458",
+      "target_filename": "song_0458.mp3",
+      "target_title": "Quá Đủ Rồi",
+      "target_artist": "CoolKid"
+    },
+    {
+      "query_filename": "Ripples.mp3",
+      "query_nfc": "Ripples.mp3",
+      "target_song_code": "song_0459",
+      "target_filename": "song_0459.mp3",
+      "target_title": "Ripples of Past Reverie (English Ver.)",
+      "target_artist": "HOYO-MiX, Cassie Wei"
+    },
+    {
+      "query_filename": "Sau tất cả.m4a",
+      "query_nfc": "Sau tất cả.m4a",
+      "target_song_code": "song_0464",
+      "target_filename": "song_0464.mp3",
+      "target_title": "Sau Tất Cả",
+      "target_artist": "ERIK"
+    },
+    {
+      "query_filename": "sau-tat-ca.wav",
+      "query_nfc": "sau-tat-ca.wav",
+      "target_song_code": "song_0464",
+      "target_filename": "song_0464.mp3",
+      "target_title": "Sau Tất Cả",
+      "target_artist": "ERIK"
+    },
+    {
+      "query_filename": "Seiza.mp3",
+      "query_nfc": "Seiza.mp3",
+      "target_song_code": "song_0466",
+      "target_filename": "song_0466.mp3",
+      "target_title": "Seiza Ni Naretara",
+      "target_artist": "Kessoku Band"
+    },
+    {
+      "query_filename": "Soundscape.mp3",
+      "query_nfc": "Soundscape.mp3",
+      "target_song_code": "song_0496",
+      "target_filename": "song_0496.mp3",
+      "target_title": "Sound Scape",
+      "target_artist": "TRUE"
+    },
+    {
+      "query_filename": "Suiheisen.mp3",
+      "query_nfc": "Suiheisen.mp3",
+      "target_song_code": "song_0316",
+      "target_filename": "song_0316.mp3",
+      "target_title": "水平線",
+      "target_artist": "back number"
+    },
+    {
+      "query_filename": "Sway.mp3",
+      "query_nfc": "Sway.mp3",
+      "target_song_code": "song_0475",
+      "target_filename": "song_0475.mp3",
+      "target_title": "Sway To My Beat In Cosmos",
+      "target_artist": "Robin, HOYO-MiX, Chevy"
+    },
+    {
+      "query_filename": "Tabun.mp3",
+      "query_nfc": "Tabun.mp3",
+      "target_song_code": "song_0520",
+      "target_filename": "song_0520.mp3",
+      "target_title": "Tabun",
+      "target_artist": "YOASOBI"
+    },
+    {
+      "query_filename": "talk.wav",
+      "query_nfc": "talk.wav",
+      "target_song_code": "song_0175",
+      "target_filename": "song_0175.mp3",
+      "target_title": "Talk",
+      "target_artist": "Coldplay"
+    },
+    {
+      "query_filename": "Tháp-rơi.mp3",
+      "query_nfc": "Tháp-rơi.mp3",
+      "target_song_code": "song_0413",
+      "target_filename": "song_0413.mp3",
+      "target_title": "Tháp Rơi Tự Do (跳楼机)",
+      "target_artist": "LBI"
+    },
+    {
+      "query_filename": "Thằng-điên.mp3",
+      "query_nfc": "Thằng-điên.mp3",
+      "target_song_code": "song_0483",
+      "target_filename": "song_0483.mp3",
+      "target_title": "Thằng Điên",
+      "target_artist": "Phương Ly, JustaTee"
+    },
+    {
+      "query_filename": "toidaidot.wav",
+      "query_nfc": "toidaidot.wav",
+      "target_song_code": "song_0492",
+      "target_filename": "song_0492.mp3",
+      "target_title": "toidaidot",
+      "target_artist": "GREY D"
+    },
+    {
+      "query_filename": "vaicaunoicokhiennguoithaydoi.wav",
+      "query_nfc": "vaicaunoicokhiennguoithaydoi.wav",
+      "target_song_code": "song_0501",
+      "target_filename": "song_0501.mp3",
+      "target_title": "vaicaunoicokhiennguoithaydoi",
+      "target_artist": "GREY D, tlinh"
+    },
+    {
+      "query_filename": "vaTheLaHet.wav",
+      "query_nfc": "vaTheLaHet.wav",
+      "target_song_code": "song_0499",
+      "target_filename": "song_0499.mp3",
+      "target_title": "Và Thế Là Hết",
+      "target_artist": "Chillies"
+    },
+    {
+      "query_filename": "vetthuong.wav",
+      "query_nfc": "vetthuong.wav",
+      "target_song_code": "song_0503",
+      "target_filename": "song_0503.mp3",
+      "target_title": "Vết Thương",
+      "target_artist": "Fishy"
+    },
+    {
+      "query_filename": "Để em rời xa.m4a",
+      "query_nfc": "Để em rời xa.m4a",
+      "target_song_code": "song_0366",
+      "target_filename": "song_0366.mp3",
+      "target_title": "Để Em Rời Xa (Ballad Version)",
+      "target_artist": "Hoàng Tôn"
+    },
+    {
+      "query_filename": "Đi đâu để thấy hoa bay.m4a",
+      "query_nfc": "Đi đâu để thấy hoa bay.m4a",
+      "target_song_code": "song_0368",
+      "target_filename": "song_0368.mp3",
+      "target_title": "Đi Đâu Để Thấy Hoa Bay",
+      "target_artist": "Hoàng Dũng"
+    }
+  ]
+}

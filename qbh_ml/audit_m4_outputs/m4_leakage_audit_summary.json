@@ -1,0 +1,29 @@
+{
+  "layer1_text": {
+    "mir_qbsh_count": 48,
+    "chad_count": 300,
+    "humtrans_count": 500,
+    "humtrans_has_titles": false,
+    "shs100k_title_count": 0,
+    "shs100k_note": "Inspected coverhunter_shs100k_pretrained.pth: top-level keys=['generator']; song-title metadata absent (0 metadata keys found).",
+    "mir_vs_chad_flagged": 0,
+    "mir_vs_humtrans_flagged": null,
+    "chad_vs_humtrans_flagged": null,
+    "mir_vs_shs100k_flagged": null,
+    "chad_vs_shs100k_flagged": null
+  },
+  "layer2_acoustic": {
+    "model": "ConformerByteHum (qbh_final_v8_best.pth, dim=256, conv2d2)",
+    "threshold": 0.85,
+    "pitch_shifts": [
+      0
+    ],
+    "total_mir_qbsh": 48,
+    "total_target_songs": 800,
+    "total_pairs_checked": 38400,
+    "pairs_ge_threshold": 8,
+    "max_cosine": 0.9478,
+    "p95_cosine": 0.5717,
+    "mean_cosine": 0.3613
+  }
+}

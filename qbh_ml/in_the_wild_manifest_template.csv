@@ -1,0 +1,41 @@
+filename,song_title,scenario,device,duration_sec,notes
+audio/itw_01_quiet.wav,ABBA - Dancing Queen,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_02_noise.wav,ABBA - Dancing Queen,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_03_pitch_tempo.wav,ABBA - Dancing Queen,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_04_short_far.wav,ABBA - Dancing Queen,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_05_quiet.wav,Adele - Rolling in the Deep,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_06_noise.wav,Adele - Rolling in the Deep,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_07_pitch_tempo.wav,Adele - Rolling in the Deep,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_08_short_far.wav,Adele - Rolling in the Deep,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_09_quiet.wav,Adele - Someone Like You,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_10_noise.wav,Adele - Someone Like You,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_11_pitch_tempo.wav,Adele - Someone Like You,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_12_short_far.wav,Adele - Someone Like You,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_13_quiet.wav,Alan Walker - Faded,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_14_noise.wav,Alan Walker - Faded,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_15_pitch_tempo.wav,Alan Walker - Faded,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_16_short_far.wav,Alan Walker - Faded,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_17_quiet.wav,Billie Eilish - bad guy,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_18_noise.wav,Billie Eilish - bad guy,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_19_pitch_tempo.wav,Billie Eilish - bad guy,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_20_short_far.wav,Billie Eilish - bad guy,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_21_quiet.wav,Coldplay - Viva La Vida,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_22_noise.wav,Coldplay - Viva La Vida,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_23_pitch_tempo.wav,Coldplay - Viva La Vida,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_24_short_far.wav,Coldplay - Viva La Vida,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_25_quiet.wav,Eagles - Hotel California,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_26_noise.wav,Eagles - Hotel California,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_27_pitch_tempo.wav,Eagles - Hotel California,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_28_short_far.wav,Eagles - Hotel California,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_29_quiet.wav,Ed Sheeran - Perfect,quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_30_noise.wav,Ed Sheeran - Perfect,noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_31_pitch_tempo.wav,Ed Sheeran - Perfect,pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_32_short_far.wav,Ed Sheeran - Perfect,short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_33_quiet.wav,Jessie J - Flashlight (from Pitch Perfect 2),quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_34_noise.wav,Jessie J - Flashlight (from Pitch Perfect 2),noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_35_pitch_tempo.wav,Jessie J - Flashlight (from Pitch Perfect 2),pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_36_short_far.wav,Jessie J - Flashlight (from Pitch Perfect 2),short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm
+audio/itw_37_quiet.wav,"Shawn Mendes, Camila Cabello - Senorita",quiet,phone_mic,10,"Phong yen tinh, hat ro giai dieu 10-12s"
+audio/itw_38_noise.wav,"Shawn Mendes, Camila Cabello - Senorita",noise,phone_mic,10,Bat quat hoac tieng on nen nhe
+audio/itw_39_pitch_tempo.wav,"Shawn Mendes, Camila Cabello - Senorita",pitch_tempo,laptop_mic,10,Hat lech tong (cao/thap hon) & nhanh/cham hon goc
+audio/itw_40_short_far.wav,"Shawn Mendes, Camila Cabello - Senorita",short_far,phone_mic,10,Ngan nga ngan 5-7s hoac de mic xa 50cm

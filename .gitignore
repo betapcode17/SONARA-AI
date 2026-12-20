@@ -1,11 +1,8 @@
 # ==============================================================================
-# .gitignore for PBL6 (Music Information Retrieval: Cover Song & Humming QBH)
+# .gitignore for SONARA-AI (Query-by-Humming & Cover Song Retrieval)
 # ==============================================================================
 
-# ------------------------------------------------------------------------------
-# 1. Datasets & Raw / Processed Audio (Dữ liệu âm thanh lớn)
-# ------------------------------------------------------------------------------
-# Audio formats
+# Audio & Video binaries
 *.wav
 *.mp3
 *.flac
@@ -17,14 +14,12 @@
 *.midi
 *.pv
 *.silent
-
-# Video formats
 *.mp4
 *.avi
 *.mov
 *.mkv
 
-# Large data formats & tabular datasets
+# Large array / dataset binaries
 *.parquet
 *.arrow
 *.feather
@@ -32,31 +27,11 @@
 *.hdf5
 *.npy
 *.npz
+*.index
+*.nbc
+*.nbi
 
-# Specific dataset directories & archives in project
-datasets.zip
-**/datasets_unused/
-**/2_music_database/
-**/covers80/
-**/datacos/
-**/dataset_split/train/
-**/dataset_split/val/
-**/dataset_split/test/
-**/raw_data/
-**/dataset_raw/
-
-# Preserve dataset scripts, metadata configs, and folder keepers
-!**/datasets/*.py
-!**/datasets/*.json
-!**/datasets/*.csv
-!**/dataset_split/*.json
-!**/dataset_split/*.csv
-!**/datasets/**/.gitkeep
-!**/datasets/**/README.md
-
-# ------------------------------------------------------------------------------
-# 2. Model Weights & Checkpoints (Trọng số mô hình - File dung lượng lớn)
-# ------------------------------------------------------------------------------
+# Model checkpoints & weights (keep folder .gitkeep only)
 *.pt
 *.pth
 *.ckpt
@@ -66,40 +41,30 @@ datasets.zip
 *.pkl
 *.pickle
 *.joblib
-
-# Ignore all checkpoint contents but keep directory structure
 checkpoints/*
 **/checkpoints/*
-**/checkpoints/**/*
-!**/checkpoints/**/
-!**/checkpoints/**/.gitkeep
-**/pretrain_model/
-**/pt_model/
+!**/checkpoints/.gitkeep
 
-# ------------------------------------------------------------------------------
-# 3. Cache & Extracted Feature Stores (Bộ nhớ đệm & Vector Index)
-# ------------------------------------------------------------------------------
-cache/
+# Local music libraries, separated vocal stems, caches & feedback
+qbh_engine/catalog_library/
+qbh_engine/library/
+qbh_engine/stems/
+qbh_engine/.cache/
+qbh_engine/feedback/
+qbh_engine/library_1000/*.mp3
+qbh_ml/_local_eval_ws/
+qbh_ml/_old_archive/
+qbh_ml/data_expansion_v8/
+qbh_ml/kaggle_humtrans_v8/
+qbh_ml/in_the_wild_dataset/
+qbh_ml/qbh_final_v8_train_outputs/
+stage1_csi/datasets/raw_data/
 **/cache/
 **/cqt_cache/
-**/evaluation_features/
-*.index
-*.nbc
-*.nbi
-
-# ------------------------------------------------------------------------------
-# 4. Training Runs, Backups & Build Bundles
-# ------------------------------------------------------------------------------
-runs/
 **/runs/
-backups/
 **/backups/
-dist/*.zip
-dist/*.tar*
 
-# ------------------------------------------------------------------------------
-# 5. Compressed Archives (File nén dung lượng lớn)
-# ------------------------------------------------------------------------------
+# Archives
 *.zip
 *.tar
 *.tar.gz
@@ -109,9 +74,7 @@ dist/*.tar*
 *.gz
 *.bz2
 
-# ------------------------------------------------------------------------------
-# 6. Python & Environment
-# ------------------------------------------------------------------------------
+# Python & Environments
 __pycache__/
 *.py[cod]
 *$py.class
@@ -120,38 +83,19 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 build/
-develop-eggs/
 dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
 *.egg
-
-# Virtual environments
 venv/
 .venv/
 env/
 ENV/
-env.bak/
-venv.bak/
 
-# ------------------------------------------------------------------------------
-# 7. Jupyter Notebooks
-# ------------------------------------------------------------------------------
+# Jupyter
 .ipynb_checkpoints/
 *-checkpoint.ipynb
 
-# ------------------------------------------------------------------------------
-# 8. Secrets, Credentials & Environment Variables (Bảo mật tài khoản)
-# ------------------------------------------------------------------------------
+# Secrets & Credentials
 .env
 .env.*
 !.env.example
@@ -161,35 +105,19 @@ client_secret*.json
 *.pem
 *.key
 
-# ------------------------------------------------------------------------------
-# 9. Logs & Experiment Trackers
-# ------------------------------------------------------------------------------
+# Logs & Trackers
 *.log
 logs/
 wandb/
 lightning_logs/
 tensorboard/
 
-# ------------------------------------------------------------------------------
-# 10. IDE, Office Temporary & Operating System Files
-# ------------------------------------------------------------------------------
-# VS Code
+# IDEs & OS
 .vscode/*
 !.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-
-# JetBrains (PyCharm, etc.)
 .idea/
-
-# Office temporary lock files
 ~$*.docx
 ~$*.xlsx
-~$*.pptx
-
-# OS specific files
 .DS_Store
 Thumbs.db
-ehthumbs.db
 desktop.ini
